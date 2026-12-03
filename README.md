@@ -54,15 +54,6 @@ I don't just send requests — I handle everything around them: session state, p
 
 ---
 
-### 📊 GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=hanphanr1&show_icons=true&theme=tokyonight&hide_border=true" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hanphanr1&layout=compact&theme=tokyonight&hide_border=true" height="160" />
-</p>
-
----
-
 ### 📫 Work with me
 
 Open to freelance **automation, web scraping and API** projects. Message me with the workflow you want automated — I'll tell you honestly if it's doable and the best approach.
