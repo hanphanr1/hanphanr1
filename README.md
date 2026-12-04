@@ -45,12 +45,16 @@ I don't just send requests — I handle everything around them: session state, p
 
 ### 📌 Featured projects
 
-| Project | What it does |
-|---|---|
-| **[Forge](https://github.com/hanphanr1/Forge)** | Local workbench for reverse-engineering app & web protocol clients — JADX, radare2, Frida, live HTTP probes |
-| **[Minnow](https://github.com/hanphanr1/Minnow)** | Lightweight desktop workspace to run parallel AI coding agents — Rust + Tauri + Svelte |
-| **[fetchy](https://github.com/hanphanr1/fetchy)** | Ultra-light native Windows download accelerator — work-stealing segmentation, HTTP/3 |
-| **[vibeaudit](https://github.com/hanphanr1/vibeaudit)** | Static security auditor for Next.js / Supabase / Stripe — AST/SQL/JWT rules, CLI & MCP server |
+| Project | What it does | Stack |
+|---|---|---|
+| **[price-monitor](https://github.com/hanphanr1/price-monitor)** | Tracks product prices across static and JavaScript-heavy shops, keeps history, and flags drops on a local dashboard with optional chat alerts. | Python, Playwright, FastAPI, SQLite |
+| **[ai-doc-pipeline](https://github.com/hanphanr1/ai-doc-pipeline)** | Turns incoming PDFs, text files, and email into validated CRM records — folder, IMAP, or webhook ingest, cost-capped LLM extraction, exactly-once sync, audit and replay. | Python, FastAPI, Docker, n8n |
+| **[webhook-hub](https://github.com/hanphanr1/webhook-hub)** | Self-hosted webhook intake: verify signatures, dedupe deliveries, and route normalized events to a database, CSV, or chat, with retries, a dead-letter queue, and safe replay. | Python, FastAPI, PostgreSQL, Docker, n8n |
+| **[shop-scraper-scheduler](https://github.com/hanphanr1/shop-scraper-scheduler)** | Scheduled, polite monitor for a JavaScript-heavy shop — detects price and stock changes, writes spreadsheet-ready CSV, and sends alerts with retries. | Python, Playwright, FastAPI, PostgreSQL |
+
+**Open-source tooling:** **[omp-re](https://github.com/hanphanr1/omp-re)** — a radare2 reverse-engineering extension for the [omp](https://omp.sh) coding agent, ported to omp 19.4 (v0.2.0). TypeScript.
+
+Also: **[Minnow](https://github.com/hanphanr1/Minnow)** (desktop workspace for parallel AI coding agents) · **[fetchy](https://github.com/hanphanr1/fetchy)** (native Windows download accelerator) · **[vibeaudit](https://github.com/hanphanr1/vibeaudit)** (static security auditor for Next.js / Supabase / Stripe).
 
 ---
 
